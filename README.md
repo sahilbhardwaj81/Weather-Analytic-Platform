@@ -1,4 +1,4 @@
-# Site – Weather Analytics Platform
+# Weather Analytics Platform
 
 A weather analytics platform that uses machine learning models and live weather data to provide weather predictions and insights.
 
