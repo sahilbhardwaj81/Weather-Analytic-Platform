@@ -1,125 +1,44 @@
 # Site – Weather Analytics Platform
 
-An AI-powered Weather Analytics Platform that leverages machine learning models and real-time weather data to provide weather predictions and analytical insights.
+A weather analytics platform that uses machine learning models and live weather data to provide weather predictions and insights.
 
-> **Project Note:** All machine learning models, including data preprocessing, feature engineering, model training, evaluation, and optimization, were designed and developed by me. The frontend and backend of the application were created using AI-assisted development tools.
+> **Note:** The machine learning models in this project were designed and developed by me. The frontend and backend were created using AI-assisted development tools.
 
----
+## Features
 
-# Features
-
-* 🌤️ Live weather data retrieval using a Weather API
+* 🌤️ Live weather data using a Weather API
 * 💨 Wind speed prediction
 * 🌧️ Rainfall prediction
 * ☔ Rainfall classification
-* 📈 Interactive weather analytics dashboard
 
----
+## Machine Learning Models
 
-# Machine Learning Models
+* **Wind Speed Prediction Model** – Predicts wind speed using weather data.
+* **Rainfall Prediction Model** – Predicts rainfall from weather parameters.
+* **Rainfall Classification Model** – Classifies rainfall conditions based on weather inputs.
 
-## 💨 Wind Speed Prediction Model
+## Modules
 
-A supervised machine learning model developed to predict wind speed using meteorological features such as temperature, humidity, atmospheric pressure, visibility, and other weather parameters.
+* **Weather API** – Fetches live weather data.
+* **Wind Prediction** – Generates wind speed predictions.
+* **Rainfall Prediction** – Predicts rainfall values.
+* **Rainfall Classification** – Classifies rainfall conditions.
+* **Frontend** *(AI-Assisted)* – User interface for interacting with the platform.
+* **Backend** *(AI-Assisted)* – Server-side application logic.
 
-**Purpose**
-
-* Forecast wind speed from weather conditions.
-* Assist in weather monitoring and analysis.
-
----
-
-## 🌧️ Rainfall Prediction Model
-
-A regression model trained to estimate rainfall based on historical weather observations and current atmospheric conditions.
-
-**Purpose**
-
-* Predict expected rainfall.
-* Improve weather forecasting accuracy.
-
----
-
-## ☔ Rainfall Classification Model
-
-A classification model that predicts whether rainfall is expected (or classifies rainfall into predefined categories) using weather-related features.
-
-**Purpose**
-
-* Categorize rainfall conditions.
-* Support quick weather-based decision making.
-
----
-
-# Project Modules
-
-## Weather API Module
-
-* Fetches live weather information.
-* Supplies current weather parameters for analysis and prediction.
-
-## Wind Prediction Module
-
-* Uses the trained Wind Speed Prediction Model to estimate wind speed.
-
-## Rainfall Prediction Module
-
-* Uses the trained Rainfall Prediction Model to forecast rainfall.
-
-## Rainfall Classification Module
-
-* Uses the trained classification model to determine rainfall categories.
-
-## Frontend *(AI-Assisted)*
-
-* Provides an interactive user interface for viewing weather information and prediction results.
-* Developed using AI-assisted development tools.
-
-## Backend *(AI-Assisted)*
-
-* Handles application logic, routing, and communication between the user interface and the machine learning modules.
-* Developed using AI-assisted development tools.
-
----
-
-# Technologies Used
-
-### Machine Learning
+## Technologies
 
 * Python
 * Scikit-learn
 * Pandas
 * NumPy
 * Joblib
-
-### Data Source
-
 * Weather API
 
-### Web Application
+## Acknowledgement
 
-* Frontend *(AI-Assisted)*
-* Backend *(AI-Assisted)*
+The machine learning models, including their development and training, were created by me. AI-assisted development tools were used to build the frontend and backend of the application.
 
----
-
-# Repository Structure
-
-```text
-Site/
-├── models/
-├── data/
-├── notebooks/
-├── frontend/
-├── backend/
-├── app.py
-├── requirements.txt
-└── README.md
-```
-
----
-
-# Acknowledgement
 
 The machine learning component of this project—including data preprocessing, feature engineering, model development, training, evaluation, and optimization—was independently developed by me.
 
