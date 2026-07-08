@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - DEBUG=False
+      - WEATHER_API_KEY=${WEATHER_API_KEY}
+      - MODEL_PATH=/app/models/weather_multi_output_model.joblib
+    volumes:
+      - ./models:/app/models
+      - ./backend:/app
+    command: gunicorn --bind 0.0.0.0:5000 app:app
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - VITE_API_BASE=http://localhost:5000
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  models:
